@@ -1,0 +1,17 @@
+I want to build a simple instagram-style social media app using Clerk for authentication and Convex for the backend/database.
+
+Users should beable to:
+
+* Sign up/login with Google and Apple
+* Create image or video posts
+* Follow/unfollow other users
+* Like and comment on posts
+* Delete their own posts and comments
+* Send direct messages to other users
+* View and edit their profile
+
+The app should have 4 main tabs: Home, Messages, Explore, and Profile.
+Keep the UI modern, clean, minimal, and mobile-first.
+
+We will use native tabs. Styling we want to use nativewind
+
