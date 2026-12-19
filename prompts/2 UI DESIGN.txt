@@ -1,0 +1,4 @@
+Depending on the plan that I have I want you to generate a prompt like this that will generate me a UI design
+
+------------------------
+
