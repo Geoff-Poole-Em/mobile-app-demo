@@ -2,3 +2,6 @@ Depending on the plan that I have I want you to generate a prompt like this that
 
 ------------------------
 
+## Build Authentication screen
+
+ Now let's go ahead and build the authentication screen.  Here, i have attached the UI design, and I want you to put yourself into a loop where you take a screenshot from the simulator and compare it to the actual design image and keep going until it is looking identical
