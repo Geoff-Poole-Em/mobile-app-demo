@@ -6,7 +6,7 @@ import { SignInPrompt } from "../components/auth/SignInPrompt";
 import { SocialAuthButton } from "../components/auth/SocialAuthButton";
 
 // Switch to "woman" to use the original auth portrait again.
-const AUTH_CHARACTER: "man" | "woman" = "man";
+const AUTH_CHARACTER: "man" | "woman" = "woman";
 const authBackgrounds = {
   man: require("../../assets/images/auth-background-man.png"),
   woman: require("../../assets/images/auth-background.png"),
